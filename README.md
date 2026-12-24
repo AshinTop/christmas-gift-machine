@@ -6,7 +6,7 @@ A festive mobile-first H5 gift experience for Christmas Eve. Spin the three reel
 
 [GitHub Pages](https://ashintop.github.io/christmas-gift-machine/)
 
-- 首次访问及刷新均播放电影感圣诞老人送礼动画，可点击接礼物或跳过。
+- 首次访问及刷新均播放个人站 Ashin 卡通角色送礼开场动画（蓝色卫衣、圆眼镜与小机器人），可点击接礼物或跳过。
 - 圣诞潮玩橱窗、装饰彩灯、独立转轮与可拖动摇杆。
 - 三张相同商品才触发礼物掉落；转轮完整转动约 3.5 / 4.6 / 5.9 秒，可手动提前停止。
 - 长按摇盒、滑开封条、查看奖品、保存凭证或免费重抽。
